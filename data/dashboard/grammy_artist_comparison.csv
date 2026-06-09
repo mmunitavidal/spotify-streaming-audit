@@ -1,0 +1,3 @@
+artist_has_grammy_record,total_canciones,popularity_promedio,popularity_mediana,tasa_premium,tasa_zona_critica,grupo_grammy
+False,1126,55.290408525754884,56.0,16.429840142095912,36.234458259325045,Sin historial Grammy
+True,868,65.02188940092167,66.5,31.451612903225808,10.483870967741936,Con historial Grammy

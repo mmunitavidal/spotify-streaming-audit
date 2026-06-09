@@ -1,0 +1,459 @@
+title,artist,top_genre,year,decade,popularity,artist_has_grammy_record,cluster_name,pca_1,pca_2
+dance monkey,tones and i,australian pop,2019,2010s,100,False,Vibe energética bailable,0.47105476801322477,0.22605712747683646
+memories,maroon 5,pop,2019,2010s,98,True,Vibe acústica suave,-0.6208618918565456,0.3862761308151373
+bad guy,billie eilish,electropop,2019,2010s,95,True,Vibe energética bailable,-0.1361847059020486,0.30307908079055274
+all i want for christmas is you,mariah carey,dance pop,1994,1990s,95,True,Vibe energética bailable,0.10460798121401856,-1.3104415640709097
+believer,imagine dragons,modern rock,2017,2010s,88,True,Vibe energética bailable,2.409896779228908,0.09267450019049787
+shallow,lady gaga,dance pop,2018,2010s,88,True,Vibe energética bailable,-0.15156260915102523,-1.1452741106900906
+high hopes,panic! at the disco,baroque pop,2018,2010s,87,False,Vibe energética bailable,2.3659419959700636,-0.7345996009425371
+shape of you,ed sheeran,pop,2017,2010s,87,True,Vibe energética bailable,1.7672307091944708,1.0258306866657998
+perfect,ed sheeran,pop,2017,2010s,87,True,Vibe energética bailable,0.18586013192314804,-1.4596456275117007
+thunder,imagine dragons,modern rock,2017,2010s,86,True,Vibe energética bailable,1.70094080438783,-1.3990443801601316
+all of me,john legend,neo mellow,2013,2010s,86,True,Vibe acústica suave,-1.803830636022562,-1.2302332011242825
+one kiss (with dua lipa),calvin harris,dance pop,2018,2010s,86,False,Vibe energética bailable,2.7053929709827624,-0.2178600538305693
+someone you loved,lewis capaldi,pop,2018,2010s,85,False,Vibe acústica suave,-0.6623374906965503,-0.9771375608326903
+wake me up,avicii,big room,2013,2010s,85,False,Vibe energética bailable,1.7792358709662213,-0.6243173478653632
+havana (feat. young thug),camila cabello,dance pop,2018,2010s,85,False,Vibe energética bailable,1.1630077798193448,-0.5247192671329767
+last christmas,wham!,dance rock,2019,2010s,85,False,Vibe energética bailable,1.320719016542611,1.1052300676513391
+the less i know the better,tame impala,australian psych,2015,2010s,85,False,Vibe energética bailable,2.317559636494343,-0.06973716085369354
+something just like this,the chainsmokers,electropop,2017,2010s,84,False,Vibe energética bailable,1.12583585074976,-0.7163999951436756
+natural,imagine dragons,modern rock,2018,2010s,84,True,Vibe energética bailable,0.7266509239293387,-1.0410956545008143
+africa,toto,album rock,1982,1980s,84,True,Vibe acústica suave,-1.3653267490503904,2.2519816433614994
+stay with me,sam smith,pop,2014,2010s,84,True,Vibe acústica suave,-0.8950923990259327,-1.8703244859244266
+do they know it's christmas? - 1984 version,band aid,electro,2004,2000s,84,False,Vibe energética bailable,0.6323352252014961,-0.641534834976429
+christmas lights,coldplay,permanent wave,2010,2010s,84,True,Vibe acústica suave,-0.6686935556955335,-1.886854931039952
+photograph,ed sheeran,pop,2014,2010s,84,True,Vibe acústica suave,-1.2646981088436648,-0.7541660490582938
+pumped up kicks,foster the people,indie pop,2011,2010s,84,False,Vibe energética bailable,2.080934526164329,1.0360390635826204
+every breath you take,the police,album rock,1983,1980s,84,True,Vibe energética bailable,-0.2883708147932652,2.144743292624374
+youngblood,5 seconds of summer,boy band,2018,2010s,84,False,Vibe energética bailable,1.571963364265566,-1.8137920260200577
+thinking out loud,ed sheeran,pop,2014,2010s,84,True,Vibe energética bailable,0.46461740370954446,0.40027040711395523
+the scientist,coldplay,permanent wave,2002,2000s,84,True,Vibe acústica suave,-1.0993695715446101,-0.8311880027946207
+stressed out,twenty one pilots,modern rock,2015,2010s,83,True,Vibe energética bailable,1.6692579906526719,0.14163015840663007
+bad liar,imagine dragons,modern rock,2018,2010s,83,True,Vibe energética bailable,0.25337683179984727,-2.5195092004871085
+can't hold us - feat. ray dalton,macklemore & ryan lewis,dance pop,2012,2010s,83,True,Vibe energética bailable,2.7949356532532583,0.09954912275646963
+fairytale of new york (feat. kirsty maccoll),the pogues,celtic punk,1988,1980s,83,False,Vibe energética bailable,-0.21086927107044237,-0.9182547667268876
+highway to hell,ac/dc,album rock,1979,1970s,83,True,Vibe energética bailable,1.5312341201369495,-0.19382836159582778
+love yourself,justin bieber,canadian pop,2015,2010s,83,False,Vibe acústica suave,-1.2093597065599095,0.06939050583931199
+happier,ed sheeran,pop,2017,2010s,83,True,Vibe acústica suave,-0.7621298508567991,-1.357062714015401
+in the end,linkin park,alternative metal,2000,2000s,83,True,Vibe energética bailable,1.546713015752891,-0.7686512043332719
+back in black,ac/dc,album rock,1980,1980s,83,True,Vibe energética bailable,1.0117935790944685,-0.18830884368634287
+take on me,a-ha,dance rock,1985,1980s,83,False,Vibe energética bailable,1.8447509874624626,1.021715219049851
+livin' on a prayer,bon jovi,glam metal,1986,1980s,83,False,Vibe energética bailable,2.107838123318911,0.32108353912782706
+sweet home alabama,lynyrd skynyrd,album rock,1974,1970s,82,False,Vibe energética bailable,0.2197185032540017,1.9675941685436469
+september,"earth, wind & fire",disco,2018,2010s,82,True,Vibe energética bailable,2.238464402775878,0.7735457087431016
+uptown funk,mark ronson,dance pop,2015,2010s,82,False,Vibe energética bailable,2.089026087860173,1.3885826817174707
+shotgun,george ezra,folk-pop,2018,2010s,82,False,Vibe energética bailable,1.7425183972898521,0.03047158095041209
+do i wanna know?,arctic monkeys,garage rock,2013,2010s,82,False,Vibe energética bailable,0.2702259707023781,-0.788663202127364
+i'm yours,jason mraz,acoustic pop,2008,2000s,82,True,Vibe energética bailable,-0.026687829886750003,0.7670837765676319
+"rocket man (i think it's going to be a long, long time)",elton john,glam rock,1972,1970s,82,True,Vibe acústica suave,-0.7491614367184299,0.5169397584746611
+without me,eminem,detroit hip hop,2002,2000s,82,True,Vibe energética bailable,2.371313851098749,0.8925558913876872
+hotel california - 2013 remaster,eagles,album rock,1976,1970s,82,True,Vibe energética bailable,0.2715015250444159,0.8760422075878239
+in my blood,shawn mendes,canadian pop,2018,2010s,82,False,Vibe energética bailable,1.3546269120127,-0.6690963074607224
+when i was your man,bruno mars,dance pop,2012,2010s,82,True,Vibe acústica suave,-1.6883610565787206,-0.19006688511786926
+whatever it takes,imagine dragons,modern rock,2017,2010s,82,True,Vibe energética bailable,1.6867733964023242,-0.45150200181517386
+shut up and dance,walk the moon,indie pop,2014,2010s,82,False,Vibe energética bailable,2.326132935333185,-0.7249842788262699
+yellow,coldplay,permanent wave,2000,2000s,82,True,Vibe energética bailable,0.5572125643055479,-1.377801698096388
+creep,radiohead,alternative rock,1993,1990s,82,True,Vibe acústica suave,-0.6457390718668679,-0.9433028416169822
+here comes the sun - remastered 2009,the beatles,british invasion,1969,1960s,82,True,Vibe energética bailable,-0.2223329937751936,0.5416502250671997
+heathens,twenty one pilots,modern rock,2016,2010s,81,True,Vibe energética bailable,0.4704231929650272,0.23145621385253323
+fix you,coldplay,permanent wave,2005,2000s,81,True,Vibe acústica suave,-1.0843633839539935,-2.3982230447625725
+new light,john mayer,neo mellow,2018,2010s,81,True,Vibe energética bailable,1.5113889039814152,1.154236775519118
+californication,red hot chili peppers,alternative rock,1999,1990s,81,True,Vibe energética bailable,1.6786215029729312,-1.03699007392119
+losing my religion,r.e.m.,alternative rock,1991,1990s,81,True,Vibe energética bailable,1.9943696276270162,0.8229303160305436
+sweet dreams (are made of this) - remastered,eurythmics,dance pop,1983,1980s,81,False,Vibe energética bailable,1.2975724805985007,1.5596887436406495
+under the bridge,red hot chili peppers,alternative rock,1991,1990s,81,True,Vibe acústica suave,-0.8268408275115584,0.4477054310192367
+summer of '69,bryan adams,album rock,1984,1980s,81,False,Vibe energética bailable,1.68830278224411,0.41069665682348594
+numb,linkin park,alternative metal,2003,2000s,81,True,Vibe energética bailable,1.5666333413638673,-1.641494982194014
+thunderstruck,ac/dc,album rock,1990,1990s,81,True,Vibe energética bailable,1.386964805589603,-1.1556940496338104
+i wanna dance with somebody (who loves me),whitney houston,dance pop,1987,1980s,81,True,Vibe energética bailable,1.405272577662254,1.627373221764947
+just give me a reason (feat. nate ruess),p!nk,dance pop,2012,2010s,81,False,Vibe energética bailable,0.5639217952867853,0.10424657775891616
+billie jean,michael jackson,pop,1982,1980s,81,True,Vibe energética bailable,2.3266367002444093,1.9606561856229971
+always remember us this way,lady gaga,dance pop,2018,2010s,81,True,Vibe energética bailable,0.1922837920219473,-1.328673109850276
+all star,smash mouth,alternative rock,1999,1990s,80,False,Vibe energética bailable,2.2707978367632373,0.8145192193996187
+faded,alan walker,electro house,2018,2010s,80,False,Vibe energética bailable,0.8064319125483669,-2.1797970292744817
+sign of the times,harry styles,dance pop,2017,2010s,80,False,Vibe energética bailable,0.8720543519023161,-1.8117123770199248
+"happy - from ""despicable me 2""",pharrell williams,dance pop,2014,2010s,80,True,Vibe energética bailable,2.269441132251063,0.5314594155080011
+hey there delilah,plain white t's,neo mellow,2005,2000s,80,False,Vibe acústica suave,-1.9593628959131855,0.12089425851556246
+everybody wants to rule the world,tears for fears,art rock,1985,1980s,80,False,Vibe energética bailable,0.16220604952809803,0.970045510794581
+despacito,luis fonsi,latin,2019,2010s,80,True,Vibe energética bailable,2.163129053394041,0.137495209422862
+zombie,the cranberries,irish rock,1994,1990s,80,True,Vibe energética bailable,-0.006789730572720752,-1.3868092180644482
+just the way you are,bruno mars,dance pop,2010,2010s,80,True,Vibe energética bailable,1.8874215489638613,-0.7577334703911084
+fortunate son,creedence clearwater revival,album rock,1969,1960s,80,False,Vibe energética bailable,0.5557070039990487,1.3241297704707642
+feel good inc.,gorillaz,alternative hip hop,2005,2000s,80,False,Vibe energética bailable,1.9608676461873848,1.0909661808646578
+you say,lauren daigle,ccm,2018,2010s,80,True,Vibe acústica suave,-0.6210676012651205,-1.9325974588978838
+the real slim shady,eminem,detroit hip hop,2000,2000s,80,True,Vibe energética bailable,2.3298709095023122,1.439384607058099
+story of my life,one direction,boy band,2013,2010s,80,False,Vibe energética bailable,0.726163496886059,-1.1121094389213784
+can't stop,red hot chili peppers,alternative rock,2002,2000s,80,True,Vibe energética bailable,2.895297763636787,0.278095906222675
+driving home for christmas,chris rea,art rock,2007,2000s,80,False,Vibe energética bailable,0.7335379854212717,0.4508342623561557
+with or without you - remastered,u2,irish rock,1987,1980s,80,True,Vibe acústica suave,-0.9259120956677922,-0.5063646933386879
+galway girl,ed sheeran,pop,2017,2010s,80,True,Vibe energética bailable,2.694936518166361,-0.34459404434389596
+don't stop believin',journey,album rock,1981,1980s,80,False,Vibe energética bailable,0.4964975559541802,0.14806147944997894
+7 years,lukas graham,danish pop,2016,2010s,80,False,Vibe energética bailable,0.4902777071741108,-0.36409198570590695
+you give love a bad name,bon jovi,glam metal,1986,1980s,80,False,Vibe energética bailable,2.469292693927201,0.2650452090337286
+wannabe,spice girls,dance pop,1996,1990s,80,False,Vibe energética bailable,2.3173035226457346,1.3342220771891664
+mr. blue sky,electric light orchestra,album rock,1977,1970s,80,False,Vibe acústica suave,-1.8112423061347245,0.1780840095475279
+snow (hey oh),red hot chili peppers,alternative rock,2006,2000s,80,True,Vibe energética bailable,1.8794151697213612,-1.0785437350445255
+chop suey!,system of a down,alternative metal,2001,2000s,80,True,Vibe energética bailable,1.6717798128258623,-1.7817887300746242
+november rain,guns n' roses,glam metal,1991,1990s,80,False,Vibe energética bailable,-0.17724245644109987,-1.572505012668226
+how to save a life,the fray,modern rock,2005,2000s,80,False,Vibe energética bailable,1.1998496757673636,-0.7674473186999273
+ain't no mountain high enough,marvin gaye,classic soul,1967,1960s,80,True,Vibe energética bailable,-0.1952259487388412,2.150154774218701
+gangsta's paradise,coolio,g funk,1995,1990s,80,True,Vibe energética bailable,0.06398177252712196,0.17372487190807845
+i'm still standing,elton john,glam rock,1983,1980s,79,True,Vibe energética bailable,1.142429176553725,0.5654104807566108
+nothing breaks like a heart (feat. miley cyrus),mark ronson,dance pop,2018,2010s,79,False,Vibe energética bailable,1.4175448421685541,-1.4862712026591889
+come together - remastered 2009,the beatles,british invasion,1969,1960s,79,True,Vibe acústica suave,-1.2181506199778356,0.1783380015613487
+let it be - remastered 2009,the beatles,british invasion,1970,1970s,79,True,Vibe acústica suave,-1.4495864978927202,0.1786486197889849
+brown eyed girl,van morrison,classic rock,1967,1960s,79,False,Vibe energética bailable,0.06083062000889706,1.7314769604975335
+basket case,green day,modern rock,1994,1990s,79,True,Vibe energética bailable,2.435705113102722,-0.408314776888395
+tiny dancer,elton john,glam rock,1971,1970s,79,True,Vibe acústica suave,-1.5709116892526407,-0.09748254700750318
+fireflies,owl city,pop,2009,2000s,79,False,Vibe energética bailable,0.9687692852758819,-0.8855271461017714
+hey ya!,outkast,atl hip hop,2003,2000s,79,True,Vibe energética bailable,3.2711260637449966,0.796764374027581
+castle on the hill,ed sheeran,pop,2017,2010s,79,True,Vibe energética bailable,1.7257912559465858,-1.507148998325256
+bad romance,lady gaga,dance pop,2009,2000s,79,True,Vibe energética bailable,2.7138660087377935,0.05025892873547833
+all the small things,blink-182,pop punk,1999,1990s,79,False,Vibe energética bailable,1.9530278278524194,-0.6336851631282033
+sex on fire,kings of leon,modern rock,2008,2000s,79,True,Vibe energética bailable,1.7137067875573808,-1.1578916169597184
+should i stay or should i go - remastered,the clash,classic rock,1982,1980s,79,True,Vibe energética bailable,1.9757858491242437,1.4460125527628696
+someone like you,adele,british soul,2011,2010s,79,True,Vibe acústica suave,-1.5893815920620975,-0.7325930661156428
+wake me up before you go-go,wham!,dance rock,1984,1980s,79,False,Vibe energética bailable,0.12393627832729116,1.8298994291166348
+stairway to heaven - remaster,led zeppelin,album rock,1971,1970s,79,True,Vibe acústica suave,-2.4822026706341545,-0.36781229789383807
+royals,lorde,art pop,2013,2010s,79,True,Vibe energética bailable,-0.0575022291045436,-0.32926950284584205
+high on life (feat. bonn),martin garrix,big room,2018,2010s,78,False,Vibe energética bailable,0.5321325243709465,-1.7512564276242513
+human,rag'n'bone man,neo soul,2017,2010s,78,False,Vibe energética bailable,1.2528142888376599,-0.7340239667715847
+a sky full of stars,coldplay,permanent wave,2014,2010s,78,True,Vibe energética bailable,0.6543957565044446,-1.6347204104884432
+hymn for the weekend,coldplay,permanent wave,2015,2010s,78,True,Vibe energética bailable,0.9705078256362559,-1.506669220739462
+bitter sweet symphony,the verve,alternative rock,1997,1990s,78,False,Vibe energética bailable,1.4954728908978734,-1.1385517710020128
+tennessee whiskey,chris stapleton,contemporary country,2015,2010s,78,True,Vibe acústica suave,-0.6666988881636425,-0.854004075271167
+lost on you,lp,la pop,2017,2010s,78,False,Vibe energética bailable,1.4210247332505852,-0.9259175389312654
+supermarket flowers,ed sheeran,pop,2017,2010s,78,True,Vibe acústica suave,-2.1760774442271384,-0.5342647557594556
+24k magic,bruno mars,dance pop,2016,2010s,78,True,Vibe energética bailable,2.5064596594871786,0.15224066375456022
+hey brother,avicii,big room,2013,2010s,78,False,Vibe energética bailable,1.6555752205096506,-1.0708593966806499
+chasing cars,snow patrol,irish rock,2006,2000s,78,False,Vibe energética bailable,0.37543933261313384,-1.499665320838096
+sweet caroline,neil diamond,adult standards,1969,1960s,78,False,Vibe acústica suave,-2.8511492780626257,1.7500504857798678
+american idiot,green day,modern rock,2004,2000s,78,True,Vibe energética bailable,2.7115914797351097,-1.035247329489396
+you shook me all night long,ac/dc,album rock,1980,1980s,78,True,Vibe energética bailable,1.5375806018886713,0.5861569904166501
+i was made for lovin' you,kiss,album rock,1979,1970s,78,False,Vibe energética bailable,1.8887735948494926,1.7921936574283257
+halo,beyoncé,dance pop,2008,2000s,78,True,Vibe energética bailable,0.8630018478429764,-0.8722959686320162
+roxanne,the police,album rock,1978,1970s,78,True,Vibe energética bailable,0.9905307729696532,1.0093728203615595
+"paint it, black",the rolling stones,album rock,1966,1960s,78,True,Vibe energética bailable,0.6611342461544875,0.6194613432542065
+everywhere - 2017 remaster,fleetwood mac,album rock,1987,1980s,78,True,Vibe energética bailable,0.04186868258436504,1.671044534100602
+three little birds,bob marley & the wailers,reggae,1977,1970s,78,False,Vibe energética bailable,0.4262034504004709,1.8118977531670175
+the chain - 2004 remaster,fleetwood mac,album rock,1977,1970s,78,True,Vibe energética bailable,0.47832460943379534,0.3617557115375341
+viva la vida,coldplay,permanent wave,2008,2000s,78,True,Vibe energética bailable,0.6713782576944851,-0.9960967295730525
+yesterday - remastered 2009,the beatles,british invasion,1965,1960s,78,True,Vibe acústica suave,-3.317045705716025,0.2036304820528351
+more than a feeling,boston,album rock,1976,1970s,78,False,Vibe energética bailable,0.13860101515608408,-0.7909206396980287
+bring me to life,evanescence,alternative metal,2003,2000s,78,False,Vibe energética bailable,1.718555344926156,-2.230199778537722
+dream on,aerosmith,album rock,1973,1970s,78,True,Vibe acústica suave,-1.6580425009058497,-0.7499449399142049
+otherside,red hot chili peppers,alternative rock,1999,1990s,78,True,Vibe energética bailable,1.8015828042479274,-1.082429466348302
+how you remind me,nickelback,alternative metal,2001,2000s,78,False,Vibe energética bailable,1.474368842368877,-0.9097549691831527
+can't help falling in love,elvis presley,adult standards,1961,1960s,78,True,Vibe acústica suave,-3.318650467192417,0.7724705390721449
+imagine - remastered,john lennon,album rock,1971,1970s,78,True,Vibe acústica suave,-2.963183188431768,0.4533440885963567
+killing in the name,rage against the machine,alternative metal,1992,1990s,78,True,Vibe energética bailable,1.8283048660224361,-0.39923061966302603
+what's up?,4 non blondes,new wave pop,1992,1990s,78,False,Vibe energética bailable,-0.044955727562589046,0.08322775745484866
+paradise,coldplay,permanent wave,2011,2010s,78,True,Vibe energética bailable,0.34197684619889096,-1.7641541463565085
+"another brick in the wall, pt. 2",pink floyd,album rock,1979,1970s,77,True,Vibe acústica suave,-0.7607387231168176,2.1462217009732476
+i want to know what love is - 1999 remaster,foreigner,album rock,1984,1980s,77,False,Vibe acústica suave,-0.5775795484845814,-0.018709561738389707
+immigrant song - remaster,led zeppelin,album rock,1970,1970s,77,True,Vibe energética bailable,1.1355581357638977,0.9266443457857736
+uptown girl,billy joel,album rock,1983,1980s,77,True,Vibe energética bailable,2.5957217795018908,0.8907376600216086
+in the air tonight - 2015 remastered,phil collins,mellow gold,1981,1980s,77,True,Vibe acústica suave,-2.5512506380673896,0.20607950604735276
+could you be loved,bob marley & the wailers,reggae,1980,1980s,77,False,Vibe energética bailable,0.9853874322190431,2.4003606728790454
+how deep is your love,bee gees,adult standards,1979,1970s,77,True,Vibe energética bailable,-0.09331154031934279,1.2075025618770667
+knockin' on heaven's door,guns n' roses,glam metal,1991,1990s,77,False,Vibe energética bailable,0.8657683751551633,-0.6521124126241904
+baba o'riley,the who,album rock,1971,1970s,77,False,Vibe energética bailable,-0.35180662257987033,-0.515859596334747
+one,u2,irish rock,1991,1990s,77,True,Vibe acústica suave,-0.5608680145432359,-0.8536831592399755
+fast car,tracy chapman,folk,1988,1980s,77,True,Vibe acústica suave,-1.9739153775181963,0.7791066645520284
+dust in the wind,kansas,album rock,1977,1970s,77,False,Vibe acústica suave,-1.5192496626710916,0.29877745749197127
+wind of change,scorpions,album rock,1990,1990s,77,False,Vibe acústica suave,-0.8670269448044327,-0.6899025280906136
+your song,elton john,glam rock,1970,1970s,77,True,Vibe acústica suave,-2.338023786875655,0.7382445995267305
+a horse with no name,america,album rock,1972,1970s,77,False,Vibe acústica suave,-1.5924511892678948,2.688426211648214
+landslide,fleetwood mac,album rock,1975,1970s,77,True,Vibe acústica suave,-4.360723530439055,1.3529071611690227
+bohemian rhapsody - 2011 mix,queen,glam rock,1975,1970s,77,False,Vibe acústica suave,-1.4140024104903617,-0.5074173047491645
+i will always love you,whitney houston,dance pop,1992,1990s,77,True,Vibe acústica suave,-3.3110528074819623,-1.0650783992607165
+dancing in the dark,bruce springsteen,classic rock,1984,1980s,77,True,Vibe energética bailable,1.6595484009729284,-0.2203273277953009
+kryptonite,3 doors down,alternative metal,2000,2000s,77,False,Vibe energética bailable,1.7439176651937651,-0.46639557668936077
+(i can't get no) satisfaction - mono version,the rolling stones,album rock,1965,1960s,77,True,Vibe energética bailable,1.771096293892503,2.2659217912731457
+fly me to the moon (in other words),frank sinatra,adult standards,1962,1960s,77,True,Vibe acústica suave,-2.1282191225782894,1.66925382103164
+stand by me,ben e. king,adult standards,1962,1960s,77,False,Vibe acústica suave,-1.2296475746436748,1.7596057240242433
+it's my life,bon jovi,glam metal,2000,2000s,77,False,Vibe energética bailable,2.0856786332105766,-0.6515935097482949
+get lucky (feat. pharrell williams & nile rodgers) - radio edit,daft punk,electro,2013,2010s,77,True,Vibe energética bailable,2.0636802712708744,1.1285793261648474
+all along the watchtower,jimi hendrix,album rock,1968,1960s,77,True,Vibe energética bailable,1.1038386363131834,0.08563010691955716
+i want it that way,backstreet boys,boy band,2001,2000s,77,False,Vibe energética bailable,1.0967082365063467,-0.004379924238155714
+mirrors,justin timberlake,dance pop,2013,2010s,77,True,Vibe energética bailable,0.45091965877366985,-0.5399227395824391
+superstition - single version,stevie wonder,adult standards,2002,2000s,77,True,Vibe energética bailable,0.8406100886817828,1.2042789450463662
+take me to church,hozier,irish singer-songwriter,2014,2010s,77,False,Vibe energética bailable,0.364062957418434,-0.8515255782763594
+ni**as in paris,jay-z,east coast hip hop,2011,2010s,77,True,Vibe energética bailable,2.3083474235482733,0.7075292445591299
+everlong,foo fighters,alternative metal,1997,1990s,77,True,Vibe energética bailable,1.3036933049509964,-1.3415317344675546
+"take me home, country roads",john denver,adult standards,1997,1990s,77,True,Vibe acústica suave,-1.6935755992102237,-0.47725830234977495
+"lose yourself - from ""8 mile"" soundtrack",eminem,detroit hip hop,2005,2000s,77,True,Vibe energética bailable,1.171121213946109,-1.30792825468544
+wake me up when september ends,green day,modern rock,2004,2000s,77,True,Vibe energética bailable,1.234710428450051,-1.5941518371406804
+drops of jupiter,train,dance pop,2001,2000s,77,True,Vibe energética bailable,0.7561911971805709,-0.7574281460367228
+empire state of mind,jay-z,east coast hip hop,2009,2000s,77,True,Vibe energética bailable,2.858627573414508,-0.6541217553749256
+scar tissue,red hot chili peppers,alternative rock,1999,1990s,77,True,Vibe energética bailable,1.4526913100265155,-0.2436677116155675
+bad moon rising,creedence clearwater revival,album rock,1969,1960s,77,False,Vibe energética bailable,1.5224673074514554,1.275712347267429
+mr. brightside,the killers,modern rock,2004,2000s,77,False,Vibe energética bailable,1.5106831203082132,-2.2269661069820534
+back to black,amy winehouse,british soul,2006,2000s,77,True,Vibe energética bailable,1.319764134522089,-1.5208893568056778
+you're beautiful,james blunt,neo mellow,2005,2000s,76,False,Vibe acústica suave,-0.7048764751879253,0.33106129073595647
+clocks,coldplay,permanent wave,2002,2000s,76,True,Vibe energética bailable,0.013488641658374266,-0.7890066872710361
+raise your glass,p!nk,dance pop,2010,2010s,76,False,Vibe energética bailable,1.940598586354422,-0.007381131392174964
+9 to 5,dolly parton,classic country pop,1980,1980s,76,True,Vibe energética bailable,0.9624495745589188,0.902817933952328
+use somebody,kings of leon,modern rock,2008,2000s,76,True,Vibe energética bailable,0.6879741765462736,-2.611525359584406
+uprising,muse,modern rock,2009,2000s,76,True,Vibe energética bailable,2.139541742884168,-1.0450241443430277
+i still haven't found what i'm looking for,u2,irish rock,1987,1980s,76,True,Vibe energética bailable,1.1048454866092068,0.5249136027736966
+the pretender,foo fighters,alternative metal,2007,2000s,76,True,Vibe energética bailable,1.9389227929831374,-1.7267045726475234
+dani california,red hot chili peppers,alternative rock,2006,2000s,76,True,Vibe energética bailable,2.7099909341843773,-0.49571606091217996
+unwritten,natasha bedingfield,dance pop,2004,2000s,76,False,Vibe energética bailable,1.9672529007567983,0.25311531834187756
+merry xmas everybody,slade,album rock,1973,1970s,76,False,Vibe energética bailable,1.012574810970612,-0.5778284257356086
+smooth criminal - 2012 remaster,michael jackson,pop,1987,1980s,76,True,Vibe energética bailable,2.28091473293791,0.9899717298842293
+what about us,p!nk,dance pop,2017,2010s,76,False,Vibe energética bailable,0.6256925816873207,-1.9027525156783074
+kids,mgmt,alternative dance,2007,2000s,76,False,Vibe energética bailable,1.6251472728679797,-2.131831817535594
+is this love,bob marley & the wailers,reggae,1978,1970s,76,False,Vibe energética bailable,0.8913449102862486,1.840992134790259
+california dreamin' - single version,the mamas & the papas,adult standards,1966,1960s,76,False,Vibe energética bailable,-0.2892388600528846,1.2691046592355897
+don't stop me now - 2011 mix,queen,glam rock,1978,1970s,76,False,Vibe energética bailable,1.657760832334713,0.24943122862747646
+listen to your heart,roxette,europop,1988,1980s,76,False,Vibe energética bailable,0.5471160233648386,-0.6114028464072131
+slow dancing in a burning room,john mayer,neo mellow,2006,2000s,76,True,Vibe acústica suave,-0.9958096329449562,-0.1862554937015499
+ain't no sunshine,bill withers,classic soul,1971,1970s,76,False,Vibe acústica suave,-1.3190030869237839,0.7482284210520613
+somebody that i used to know,gotye,australian pop,2011,2010s,76,True,Vibe energética bailable,0.5169531174467635,1.1988470705823164
+free fallin',tom petty,album rock,1989,1980s,76,True,Vibe acústica suave,-0.6044424854429784,0.9989369122292128
+"i don't want to miss a thing - from ""armageddon"" soundtrack",aerosmith,album rock,1998,1990s,76,True,Vibe energética bailable,0.2629142245473628,-1.973259291386907
+way down we go,kaleo,icelandic indie,2016,2010s,76,False,Vibe acústica suave,-0.577543530122218,-1.1385203991217203
+the boys of summer,don henley,album rock,1984,1980s,76,True,Vibe acústica suave,-0.7172252244962165,1.741460379825774
+girls just want to have fun,cyndi lauper,dance pop,1983,1980s,76,False,Vibe energética bailable,1.6485178371778086,1.053204071709101
+no diggity,blackstreet,boy band,1996,1990s,76,True,Vibe energética bailable,1.4352143979290009,1.2100762231026436
+let it happen,tame impala,australian psych,2015,2010s,76,False,Vibe energética bailable,2.084904297658407,-0.60776418748733
+whole lotta love - 1990 remaster,led zeppelin,album rock,1969,1960s,76,True,Vibe energética bailable,0.21856437274274548,0.11675852885042257
+gimme shelter,the rolling stones,album rock,1969,1960s,76,True,Vibe energética bailable,-0.17801651511598177,0.9572641789208872
+heaven,bryan adams,album rock,1984,1980s,76,False,Vibe energética bailable,0.11654891765917841,-0.9300848117588492
+blurred lines,robin thicke,dance pop,2013,2010s,76,False,Vibe energética bailable,2.194011803945141,1.0115970911266872
+"mrs. robinson - from ""the graduate"" soundtrack",simon & garfunkel,classic rock,1968,1960s,76,False,Vibe acústica suave,-1.4791384271634829,2.3639870520393287
+let her go,passenger,folk-pop,2013,2010s,76,False,Vibe energética bailable,-0.17187242019318086,-1.5020957231605703
+you can't hurry love - 2016 remaster,phil collins,mellow gold,1982,1980s,76,True,Vibe energética bailable,2.2197541986015206,0.717398932720633
+the a team,ed sheeran,pop,2011,2010s,76,True,Vibe acústica suave,-1.3066559228721777,0.0031755716104077468
+always,bon jovi,glam metal,1994,1990s,76,False,Vibe energética bailable,0.41742644195105566,-1.3244866566647802
+careless whisper,george michael,dance rock,1998,1990s,76,True,Vibe energética bailable,0.8571306109149776,0.6624207317920864
+love on top,beyoncé,dance pop,2011,2010s,76,True,Vibe energética bailable,1.8744343443479594,-0.15965277310032416
+mr. jones,counting crows,alternative rock,1993,1990s,76,False,Vibe energética bailable,1.414662809371852,0.4588854668156594
+eye of the tiger,survivor,album rock,1985,1980s,76,True,Vibe energética bailable,0.685518706976419,1.3590108702516066
+start me up - remastered,the rolling stones,album rock,1981,1980s,76,True,Vibe energética bailable,2.5961612617366607,1.2137546711405809
+my sweet lord,george harrison,album rock,1970,1970s,76,True,Vibe energética bailable,0.4448644243829612,0.7792895546032415
+black hole sun,soundgarden,alternative metal,1994,1990s,76,True,Vibe energética bailable,0.9072328285762307,-2.061009873853935
+21 guns,green day,modern rock,2009,2000s,75,True,Vibe energética bailable,1.0023532161844317,-2.059652954833677
+iris,the goo goo dolls,alternative rock,2007,2000s,75,False,Vibe energética bailable,1.2055355218521036,-1.6562778068299795
+i say a little prayer,aretha franklin,adult standards,1968,1960s,75,True,Vibe acústica suave,-1.7979088097972082,1.5011129908313972
+purple rain,prince,funk,1984,1980s,75,True,Vibe acústica suave,-0.8504513637917512,-1.0202329965878234
+born in the u.s.a.,bruce springsteen,classic rock,1984,1980s,75,True,Vibe energética bailable,1.6143850812138354,-0.5059739981030291
+gravity,john mayer,neo mellow,2006,2000s,75,True,Vibe acústica suave,-1.4069699547071821,0.16694884077609728
+stan,eminem,detroit hip hop,2000,2000s,75,True,Vibe energética bailable,2.010907731023796,0.1694887569230732
+crazy in love (feat. jay-z),beyoncé,dance pop,2003,2000s,75,True,Vibe energética bailable,1.7361410624957143,0.28030954601335867
+hold the line,toto,album rock,1978,1970s,75,True,Vibe energética bailable,0.41954187565021256,1.111275614938337
+"free fallin' - live at the nokia theatre, los angeles, ca - december 2007",john mayer,neo mellow,2008,2000s,75,True,Vibe acústica suave,-2.3262443231106555,-0.7181871119927153
+best of you,foo fighters,alternative metal,2005,2000s,75,True,Vibe energética bailable,1.6391168328393912,-1.7948591692600901
+the final countdown,europe,album rock,1986,1980s,75,False,Vibe energética bailable,0.8075875241985079,-0.8574726298189616
+you can call me al,paul simon,classic rock,1986,1980s,75,True,Vibe energética bailable,1.4625290787836367,1.7133626592226345
+i want to hold your hand - remastered 2015,the beatles,british invasion,2000,2000s,75,True,Vibe energética bailable,1.0751709250568589,0.29024980026124825
+comfortably numb,pink floyd,album rock,1979,1970s,75,True,Vibe acústica suave,-1.5814354835413387,-0.23880069376640423
+numb / encore,jay-z,east coast hip hop,2004,2000s,75,True,Vibe energética bailable,2.2599068950169876,0.31581966527282684
+empire state of mind (part ii) broken down,alicia keys,hip pop,2009,2000s,75,True,Vibe acústica suave,-1.5655041086887724,-1.371228518896215
+that's life,frank sinatra,adult standards,1966,1960s,75,True,Vibe acústica suave,-1.5837846754444067,1.7137545301266452
+here without you,3 doors down,alternative metal,2002,2000s,75,False,Vibe energética bailable,0.31052408991182995,-1.098317013594559
+one more light,linkin park,alternative metal,2017,2010s,75,True,Vibe acústica suave,-2.3825474336986776,-0.742626307254224
+when i come around,green day,modern rock,1994,1990s,75,True,Vibe energética bailable,2.363454855470377,0.09890827752624827
+listen to the music,the doobie brothers,album rock,1972,1970s,75,True,Vibe energética bailable,0.07013897124086517,2.35822070931959
+the monster,eminem,detroit hip hop,2013,2010s,75,True,Vibe energética bailable,2.4952303618312532,0.05224186218164474
+grenade,bruno mars,dance pop,2010,2010s,75,True,Vibe energética bailable,0.5151122300791614,-0.6729131336631688
+good riddance (time of your life),green day,modern rock,1997,1990s,75,True,Vibe energética bailable,0.06138545555955257,0.019550746605875025
+superheroes,the script,celtic rock,2014,2010s,75,False,Vibe energética bailable,2.286659679801432,-1.0150397452264646
+one more time,daft punk,electro,2001,2000s,75,True,Vibe energética bailable,0.901868418882931,-0.09144336386846408
+take it easy - 2013 remaster,eagles,album rock,1972,1970s,75,True,Vibe energética bailable,0.1135292784849993,1.395571834513689
+walk on the wild side,lou reed,art rock,1972,1970s,75,True,Vibe acústica suave,-2.7714989713327935,1.3871899571043476
+"my heart will go on - love theme from ""titanic""",céline dion,canadian pop,1997,1990s,75,True,Vibe acústica suave,-2.6689268615538215,-1.083301866295847
+the sound of silence,disturbed,alternative metal,2015,2010s,75,False,Vibe acústica suave,-1.6028059973229414,-1.9825851977378373
+run the world (girls),beyoncé,dance pop,2011,2010s,75,True,Vibe energética bailable,2.7962910805976424,0.2341416371810187
+little talks,of monsters and men,folk-pop,2012,2010s,75,False,Vibe energética bailable,1.4066444358408254,-1.5017542888896083
+you're so vain,carly simon,adult standards,1972,1970s,75,False,Vibe energética bailable,0.7244591102478395,1.2703813282156142
+"can't stop the feeling! (original song from dreamworks animation's ""trolls"")",justin timberlake,dance pop,2016,2010s,75,True,Vibe energética bailable,2.214728580938961,-0.06487174589290619
+linger,the cranberries,irish rock,1993,1990s,75,True,Vibe acústica suave,-1.4274620135286025,-0.5289989695654365
+even flow,pearl jam,alternative rock,1991,1990s,75,True,Vibe energética bailable,1.104922488651195,-1.402628137563171
+the joker,steve miller band,album rock,1973,1970s,75,False,Vibe acústica suave,-0.36845713748587977,1.7143624674620508
+skinny love,birdy,neo mellow,2011,2010s,75,False,Vibe acústica suave,-2.207381094692802,-1.626276092725013
+the sound of silence - acoustic version,simon & garfunkel,classic rock,1964,1960s,75,False,Vibe acústica suave,-3.1185158759683174,1.135734911777213
+alive,pearl jam,alternative rock,1991,1990s,75,True,Vibe energética bailable,1.344140660408944,-1.0601047607428729
+(don't fear) the reaper,blue öyster cult,album rock,1976,1970s,75,False,Vibe energética bailable,0.6935628514800714,-0.7574441848757366
+total eclipse of the heart,bonnie tyler,europop,1999,1990s,75,False,Vibe energética bailable,-0.04021723424501448,-1.4105049463426416
+carry on wayward son,kansas,album rock,1976,1970s,75,False,Vibe energética bailable,1.5090026270574899,0.5802881958720418
+hurt,johnny cash,arkansas country,2002,2000s,75,True,Vibe acústica suave,-1.3428237139720778,-0.9801958740965422
+black,pearl jam,alternative rock,1991,1990s,75,True,Vibe energética bailable,-0.09998222470853327,-1.5803410222357321
+heroes - 2017 remaster,david bowie,album rock,1977,1970s,75,True,Vibe energética bailable,0.9920663529506121,-0.25594847606257476
+leave a light on,tom walker,indie anthem-folk,2017,2010s,75,False,Vibe energética bailable,0.9755076794013366,-1.3559830361945504
+set fire to the rain,adele,british soul,2011,2010s,75,True,Vibe energética bailable,1.6630645332704665,-0.8321715495008011
+another day in paradise - 2016 remaster,phil collins,mellow gold,1989,1980s,74,True,Vibe acústica suave,-0.4126687627255009,0.6819172604883039
+karma police,radiohead,alternative rock,1997,1990s,74,True,Vibe energética bailable,-0.2868661824002502,-1.2029004655167228
+killing me softly with his song,fugees,east coast hip hop,1996,1990s,74,True,Vibe acústica suave,-1.0384078143207451,1.5644050515542398
+1979 - remastered 2012,the smashing pumpkins,alternative metal,1995,1990s,74,True,Vibe energética bailable,1.8077956044150771,1.8879236794049996
+forever young,alphaville,dance rock,1984,1980s,74,False,Vibe acústica suave,-0.9026443871269797,-0.22577031378533569
+down under,men at work,album rock,1996,1990s,74,False,Vibe energética bailable,2.325512936486449,1.1839661400338237
+everybody hurts,r.e.m.,alternative rock,1992,1990s,74,True,Vibe acústica suave,-1.935509803642761,-0.7047743901820331
+white room,cream,album rock,1968,1960s,74,False,Vibe acústica suave,-0.7253314637691564,1.0014737855966445
+learn to fly,foo fighters,alternative metal,1999,1990s,74,True,Vibe energética bailable,2.0305188200497306,-0.9286460061178499
+heart-shaped box,nirvana,alternative rock,1993,1990s,74,True,Vibe acústica suave,-0.4343476060896876,-1.2286988719463199
+jump around,house of pain,gangster rap,1992,1990s,74,False,Vibe energética bailable,2.060086233911869,1.5943843507988058
+in my life - remastered 2009,the beatles,british invasion,1965,1960s,74,True,Vibe acústica suave,-1.0987044127243064,1.499455824113802
+at last,etta james,adult standards,1960,1960s,74,True,Vibe acústica suave,-2.0557376624905066,-0.27818583437955585
+blackbird - remastered 2009,the beatles,british invasion,1968,1960s,74,True,Vibe acústica suave,-2.863939141194565,1.7135327201607948
+the lady in red,chris de burgh,classic uk pop,1986,1980s,74,False,Vibe acústica suave,-2.0053216739434516,1.0782351224377402
+kiss,prince,funk,1986,1980s,74,True,Vibe energética bailable,0.008635166195341715,2.438903766633657
+sunshine of your love,cream,album rock,1967,1960s,74,False,Vibe acústica suave,-0.8565840862675556,2.409829401123439
+don't cry (original),guns n' roses,glam metal,1991,1990s,74,False,Vibe energética bailable,-0.006097709227292415,-0.9148142088996455
+twist and shout - remastered 2009,the beatles,british invasion,1963,1960s,74,True,Vibe energética bailable,0.24552118576476223,1.7399007749613744
+smells like teen spirit,nirvana,alternative rock,1991,1990s,74,True,Vibe energética bailable,2.0621433772634052,-0.06552399239339209
+feeling good,nina simone,adult standards,1965,1960s,74,False,Vibe acústica suave,-2.0783848900207684,0.6959268346788071
+enter sandman,metallica,alternative metal,1991,1990s,74,True,Vibe energética bailable,1.2993380988960932,0.4168832069730538
+la grange - 2005 remaster,zz top,album rock,1973,1970s,74,False,Vibe energética bailable,0.40909807206869875,0.886742408750734
+i'm on fire,bruce springsteen,classic rock,1984,1980s,74,True,Vibe acústica suave,-1.028879894807652,2.0724561346718557
+counting stars,onerepublic,dance pop,2014,2010s,74,False,Vibe energética bailable,1.610569429826664,-0.6102153711289146
+rebel rebel - 2016 remaster,david bowie,album rock,1974,1970s,74,True,Vibe acústica suave,-0.6793201114864198,1.3939610302034764
+jolene,dolly parton,classic country pop,1974,1970s,74,True,Vibe acústica suave,-0.4747441715447477,2.081236706212077
+knockin' on heaven's door - remastered,bob dylan,album rock,1973,1970s,74,True,Vibe acústica suave,-1.598713990690485,0.2387550890974176
+she will be loved,maroon 5,pop,2002,2000s,74,True,Vibe energética bailable,1.5092705734488348,0.13642244166119463
+starman - 2012 remaster,david bowie,album rock,1972,1970s,74,True,Vibe acústica suave,-0.5446526823728916,0.6693226169868036
+american pie,don mclean,adult standards,1971,1970s,74,False,Vibe acústica suave,-1.650340052184611,1.0193491325196833
+riders on the storm,the doors,album rock,1971,1970s,74,True,Vibe energética bailable,0.052582446277294574,1.4324290807072322
+father and son,yusuf / cat stevens,british folk,1970,1970s,74,False,Vibe acústica suave,-1.8951951876551318,0.651777860677359
+boulevard of broken dreams,green day,modern rock,2017,2010s,74,True,Vibe energética bailable,1.5505380226148024,-1.3968829924168562
+dark necessities,red hot chili peppers,alternative rock,2016,2010s,74,True,Vibe energética bailable,1.1262432092798393,-1.0391264872574377
+against all odds (take a look at me now) - 2016 remaster,phil collins,mellow gold,2016,2010s,74,True,Vibe energética bailable,-0.008331944085706542,-1.5701291925756067
+adventure of a lifetime,coldplay,permanent wave,2015,2010s,74,True,Vibe energética bailable,2.4530435294465036,-0.7751706203582496
+let it go,james bay,neo mellow,2014,2010s,74,False,Vibe acústica suave,-1.817183540492763,-0.7625823842192273
+skyfall - full length,adele,british soul,2012,2010s,74,True,Vibe acústica suave,-0.6732435971423512,-2.3255919421024616
+the boys are back in town,thin lizzy,album rock,1976,1970s,74,False,Vibe energética bailable,0.30578793047013353,0.8725915939164492
+when you say nothing at all,ronan keating,dance pop,2000,2000s,74,False,Vibe acústica suave,-0.5630374095742933,-0.44787518137893445
+rehab,amy winehouse,british soul,2006,2000s,74,True,Vibe energética bailable,2.22698975907018,-0.8584960197580732
+by the way,red hot chili peppers,alternative rock,2002,2000s,74,True,Vibe energética bailable,1.5258369827910139,-1.8377241312631252
+breakeven,the script,celtic rock,2008,2000s,74,False,Vibe energética bailable,1.3721872247622597,-0.3979440173840251
+my immortal,evanescence,alternative metal,2003,2000s,74,False,Vibe acústica suave,-2.71323748189966,-2.201076341032279
+red red wine,ub40,reggae fusion,2000,2000s,74,False,Vibe energética bailable,1.1819387923761009,1.8086361766638708
+you know i'm no good,amy winehouse,british soul,2006,2000s,74,True,Vibe energética bailable,2.4205756641211877,0.26230715389684117
+waiting on the world to change,john mayer,neo mellow,2006,2000s,74,True,Vibe energética bailable,1.4835214774663166,-0.14409984713792173
+i'm gonna be (500 miles),the proclaimers,celtic rock,2003,2000s,74,False,Vibe energética bailable,1.6621098946511854,1.278063779951607
+take me out,franz ferdinand,alternative rock,2004,2000s,74,False,Vibe energética bailable,0.4382707894620164,-1.353504158331837
+don't know why,norah jones,adult standards,2002,2000s,74,True,Vibe acústica suave,-1.848042459411004,1.3666725764584768
+cry me a river,justin timberlake,dance pop,2002,2000s,74,True,Vibe energética bailable,0.26396947496549616,0.11888137864374748
+seven nation army,the white stripes,alternative rock,2003,2000s,74,True,Vibe energética bailable,0.43836020142465837,-0.0660626587948317
+if you leave me now,chicago,adult standards,1976,1970s,74,True,Vibe energética bailable,-0.007363884116515172,-0.6707494547022316
+johnny b. goode,chuck berry,blues rock,1959,1950s,74,False,Vibe energética bailable,0.01939443968572786,2.1547739753321995
+another one bites the dust - remastered 2011,queen,glam rock,1980,1980s,74,False,Vibe energética bailable,1.3321945442411565,2.168033494031486
+message in a bottle,the police,album rock,1979,1970s,74,True,Vibe energética bailable,1.6648839958568422,1.1478255803788047
+ace of spades,motörhead,album rock,1980,1980s,74,True,Vibe energética bailable,0.9253347390716772,-1.4664191916961553
+beast of burden - remastered,the rolling stones,album rock,1978,1970s,74,True,Vibe energética bailable,1.969214042756538,1.7714244301130901
+don't you want me,the human league,art rock,1981,1980s,74,False,Vibe energética bailable,1.465648754131561,2.019012766301106
+one love / people get ready - medley,bob marley & the wailers,reggae,1977,1970s,74,False,Vibe energética bailable,0.7330151903383806,2.3330904224647346
+don't stop 'til you get enough - single version,michael jackson,pop,1979,1970s,74,True,Vibe energética bailable,1.6714575292603127,2.7295578582786995
+give a little bit,supertramp,album rock,1977,1970s,74,False,Vibe energética bailable,1.2662626433310278,-0.12601929199502576
+barracuda,heart,album rock,1977,1970s,74,False,Vibe energética bailable,0.0870612512765725,1.2630732734045713
+freak on a leash,korn,alternative metal,1998,1990s,73,True,Vibe energética bailable,1.5033903737848082,-1.1798231423384022
+lonely boy,the black keys,alternative rock,2011,2010s,73,True,Vibe energética bailable,1.4235679492247408,-1.119922007123532
+give me love,ed sheeran,pop,2011,2010s,73,True,Vibe acústica suave,-1.799982262750183,-1.141127852067243
+london calling - remastered,the clash,classic rock,1979,1970s,73,True,Vibe energética bailable,1.4743481296665268,1.2137456420523511
+radioactive,imagine dragons,modern rock,2012,2010s,73,True,Vibe energética bailable,1.2051609304298767,-2.0108467684772036
+demons,imagine dragons,modern rock,2012,2010s,73,True,Vibe energética bailable,1.3697846790653647,-1.365533467217147
+psycho killer - 2005 remaster,talking heads,alternative rock,1977,1970s,73,False,Vibe energética bailable,0.9930463190821778,2.0927564577757183
+"oh, pretty woman",roy orbison,adult standards,1962,1960s,73,True,Vibe energética bailable,-0.30875206297331526,2.4437969071521555
+try,p!nk,dance pop,2012,2010s,73,False,Vibe energética bailable,1.3338416253270005,-0.16204062413989795
+boogie wonderland,"earth, wind & fire",disco,1979,1970s,73,True,Vibe energética bailable,1.3575754467105696,2.557375687728892
+wanted dead or alive,bon jovi,glam metal,1986,1980s,73,False,Vibe energética bailable,0.6425067233728322,-1.9985515435260366
+be the one,dua lipa,dance pop,2015,2010s,73,False,Vibe energética bailable,1.373420643515712,-0.9581211786127078
+hello,adele,british soul,2016,2010s,73,True,Vibe energética bailable,-0.1438193304951011,-1.5230106543978958
+sweet child o' mine,guns n' roses,glam metal,1987,1980s,73,False,Vibe energética bailable,1.7627883920567475,-0.36998645358673143
+when we were young,adele,british soul,2016,2010s,73,True,Vibe energética bailable,0.025260365280820617,-1.985777256894824
+there is a light that never goes out - 2011 remaster,the smiths,dance rock,1986,1980s,73,False,Vibe energética bailable,1.6842057181586547,0.6890439524178624
+human,the killers,modern rock,2008,2000s,73,False,Vibe energética bailable,1.467266050510504,-0.35417820048208765
+blue monday - 2016 remaster,new order,alternative rock,2005,2000s,73,False,Vibe energética bailable,1.619137482621243,1.466869985642709
+rock with you - single version,michael jackson,pop,1979,1970s,73,True,Vibe energética bailable,0.22024007396343026,2.612188353162669
+jailhouse rock,elvis presley,adult standards,1958,1950s,73,True,Vibe energética bailable,-0.03549175158425953,2.569485747713035
+down on the corner,creedence clearwater revival,album rock,1969,1960s,73,False,Vibe energética bailable,0.08687962476906197,2.8867180252522737
+my way,frank sinatra,adult standards,1969,1960s,73,True,Vibe acústica suave,-1.7922568321372236,-0.44000685919057486
+99 luftballons,nena,german pop,1983,1980s,73,False,Vibe energética bailable,0.44120959377688806,0.20868082460285048
+space oddity - 2015 remaster,david bowie,album rock,1969,1960s,73,True,Vibe acústica suave,-1.289382154638001,0.003558564052073168
+make you feel my love,adele,british soul,2008,2000s,73,True,Vibe acústica suave,-2.6861801008898856,-0.8308962044364361
+(sittin' on) the dock of the bay,otis redding,classic soul,1968,1960s,73,True,Vibe acústica suave,-1.374740464669262,2.047460859889874
+every little thing she does is magic,the police,album rock,1981,1980s,73,True,Vibe energética bailable,0.41202581772919156,0.24927843802048505
+i'm a believer - 2006 remaster,the monkees,brill building pop,1967,1960s,73,False,Vibe energética bailable,0.5027730828888656,1.6428000420117521
+respect,aretha franklin,adult standards,1967,1960s,73,True,Vibe energética bailable,1.4148871844365063,2.518946453239548
+everything,michael bublé,adult standards,2007,2000s,73,True,Vibe energética bailable,1.006036158320601,-0.1798589970785971
+starlight,muse,modern rock,2006,2000s,73,True,Vibe energética bailable,1.8076941052983775,-1.3499521263469396
+supermassive black hole,muse,modern rock,2006,2000s,73,True,Vibe energética bailable,2.6450812133814616,0.20985564326456968
+help! - remastered 2009,the beatles,british invasion,1965,1960s,73,True,Vibe energética bailable,0.6764543505279482,1.2489757621488726
+arcade,duncan laurence,dutch pop,2019,2010s,73,False,Vibe acústica suave,-2.238784150578152,-0.959970472632355
+lemon tree,fools garden,german pop rock,1995,1990s,73,False,Vibe acústica suave,-0.4764539268348648,0.9143294050612307
+magic,coldplay,permanent wave,2014,2010s,73,True,Vibe energética bailable,0.4993779991460349,-0.1858710564173457
+don't you (forget about me),simple minds,art rock,2019,2010s,73,False,Vibe energética bailable,1.5052292114470822,0.14259224118110783
+fire and rain,james taylor,adult standards,1970,1970s,73,True,Vibe acústica suave,-1.9906346451955237,1.1859755892703694
+wonderful tonight,eric clapton,album rock,1977,1970s,73,True,Vibe acústica suave,-2.6799759510055035,1.4369264329776616
+we didn't start the fire,billy joel,album rock,1989,1980s,73,True,Vibe energética bailable,2.614521491161991,1.1985656942965144
+go your own way - 2004 remaster,fleetwood mac,album rock,1977,1970s,73,True,Vibe energética bailable,2.22783202487939,0.9144838614774108
+"it must have been love - from the film ""pretty woman""",roxette,europop,1990,1990s,73,False,Vibe energética bailable,0.5729474164810434,0.4087603558079426
+born to run,bruce springsteen,classic rock,1975,1970s,73,True,Vibe energética bailable,1.5870720802195097,-0.8279066628373836
+jeremy,pearl jam,alternative rock,1991,1990s,73,True,Vibe energética bailable,0.8043172554709263,-1.7984045106376765
+money,pink floyd,album rock,1973,1970s,73,True,Vibe energética bailable,0.22443687869861112,1.0533577028328664
+buffalo soldier,bob marley & the wailers,reggae,1983,1980s,73,False,Vibe energética bailable,0.728243390692364,2.384360227234812
+alone,heart,album rock,1987,1980s,73,False,Vibe acústica suave,-2.1719993600290977,-0.5264394374475029
+bed of roses,bon jovi,glam metal,1992,1990s,73,False,Vibe energética bailable,-0.05780222466146517,-1.9243757920531928
+black dog - remaster,led zeppelin,album rock,1971,1970s,73,True,Vibe energética bailable,0.584147338367374,0.7443644937981952
+i have nothing,whitney houston,dance pop,1992,1990s,73,True,Vibe acústica suave,-1.4648409025409674,-0.3193961435999757
+no rain,blind melon,alternative metal,1992,1990s,73,False,Vibe acústica suave,-0.9735719184780923,-0.16568472405035614
+give it away,red hot chili peppers,alternative rock,1991,1990s,73,True,Vibe energética bailable,1.794074499472053,1.1318474998777839
+the man who sold the world,nirvana,alternative rock,1994,1990s,73,True,Vibe energética bailable,-0.0032995953130102056,-0.4155813058056175
+cecilia,simon & garfunkel,classic rock,1970,1970s,73,False,Vibe energética bailable,1.2988248163906666,2.4985867468935576
+hallelujah,jeff buckley,alternative rock,1994,1990s,73,False,Vibe acústica suave,-3.236013195166311,-1.3692373509344096
+roadhouse blues,the doors,album rock,1970,1970s,73,True,Vibe energética bailable,0.5317562822332651,1.8267417185946855
+the weight - remastered,the band,album rock,1968,1960s,72,False,Vibe energética bailable,-0.3590875544923393,1.152237811602611
+the boxer,simon & garfunkel,classic rock,1970,1970s,72,False,Vibe acústica suave,-1.855594637577279,1.2335571118644797
+dancing queen,abba,europop,1976,1970s,72,False,Vibe energética bailable,1.0110073098577343,0.8695958054604239
+the passenger,iggy pop,alternative rock,1977,1970s,72,False,Vibe energética bailable,1.6751322261981858,0.30716418122243316
+break on through (to the other side),the doors,album rock,1967,1960s,72,True,Vibe energética bailable,0.3383235538789344,1.0373435897719976
+baby can i hold you,tracy chapman,folk,1988,1980s,72,True,Vibe energética bailable,-0.23437753628558405,0.8335846263128058
+sir duke,stevie wonder,adult standards,1976,1970s,72,True,Vibe energética bailable,0.5089588339516796,1.8549342886613813
+under pressure - remastered,queen,glam rock,1982,1980s,72,False,Vibe energética bailable,0.2594312718420725,0.6561635839539582
+all summer long,kid rock,alternative metal,2007,2000s,72,False,Vibe energética bailable,2.7424769727756795,0.5740198567726238
+sunday bloody sunday - remastered 2008,u2,irish rock,1983,1980s,72,True,Vibe energética bailable,1.1991069321011314,0.6352164035285994
+self esteem,the offspring,alternative metal,2005,2000s,72,False,Vibe energética bailable,2.117986965475407,-0.9503276656016191
+high and dry,radiohead,alternative rock,1995,1990s,72,True,Vibe acústica suave,-0.9399799850428395,-0.539541139621269
+light my fire,the doors,album rock,1967,1960s,72,True,Vibe energética bailable,0.06704403809044139,-0.15009964122891034
+dear mama,2pac,g funk,1995,1990s,72,False,Vibe energética bailable,0.13682142499708191,0.2543003393578968
+thank god it's christmas - 2011 remaster,queen,glam rock,1984,1980s,72,False,Vibe acústica suave,-1.0091486164367354,-0.9568988422704633
+suspicious minds,elvis presley,adult standards,1969,1960s,72,True,Vibe acústica suave,-0.4666403423045786,1.2190683207053632
+all my life,foo fighters,alternative metal,2002,2000s,72,True,Vibe energética bailable,1.277130256780037,-0.046417604363090545
+tears dry on their own,amy winehouse,british soul,2006,2000s,72,True,Vibe energética bailable,1.4372934610634132,-0.6456705456627817
+she's always a woman,billy joel,album rock,1977,1970s,72,True,Vibe acústica suave,-2.6659581430820993,-0.2032446292182737
+karma chameleon - remastered,culture club,dance pop,1983,1980s,72,False,Vibe energética bailable,1.332678512733112,1.5037398689838903
+if i could turn back time,cher,dance pop,1989,1980s,72,True,Vibe energética bailable,0.029713744500267977,0.6738091300250916
+the power of love,frankie goes to hollywood,art rock,1984,1980s,72,False,Vibe acústica suave,-3.100180415808818,-0.08615140675434337
+something - remastered 2009,the beatles,british invasion,1969,1960s,72,True,Vibe acústica suave,-1.4090962985653006,0.14561668978775014
+kiss from a rose,seal,british soul,1994,1990s,72,True,Vibe acústica suave,-0.8317867636057903,-0.5604201735765841
+the logical song - remastered 2010,supertramp,album rock,1979,1970s,72,False,Vibe energética bailable,0.7230200311758619,0.9876942757160789
+purple haze,jimi hendrix,album rock,1967,1960s,72,True,Vibe energética bailable,1.5111434092940452,0.14855539203445417
+i won't give up,jason mraz,acoustic pop,2012,2010s,72,True,Vibe acústica suave,-1.7365964749841527,-0.865262742672099
+come as you are,nirvana,alternative rock,1991,1990s,72,True,Vibe energética bailable,1.4543386833841938,-0.3844102838099164
+don't dream it's over,crowded house,australian pop,1986,1980s,72,False,Vibe acústica suave,-1.2226179231501897,0.6801098539280446
+ordinary world,duran duran,dance rock,1993,1990s,72,True,Vibe energética bailable,0.24703266251750328,-0.47325019594581064
+pretty fly (for a white guy),the offspring,alternative metal,1998,1990s,72,False,Vibe energética bailable,2.750150623103753,1.0734111365457126
+shape of my heart,sting,permanent wave,1993,1990s,72,True,Vibe acústica suave,-1.7135800368659033,-0.30325065033815357
+into the mystic - 2013 remaster,van morrison,classic rock,1970,1970s,72,False,Vibe energética bailable,-0.2068829075973139,1.8080529041807079
+if you don't know me by now - 2008 remaster,simply red,british soul,1989,1980s,72,False,Vibe acústica suave,-1.2468062133212106,-0.06560994437706141
+wild horses,the rolling stones,album rock,1971,1970s,72,True,Vibe acústica suave,-1.7754391960188167,-0.5637150014431479
+still loving you,scorpions,album rock,2011,2010s,72,False,Vibe energética bailable,0.3348571537356302,-2.8770642873681327
+changes,2pac,g funk,2007,2000s,72,False,Vibe energética bailable,1.280480666645339,0.14480702068416235
+my name is,eminem,detroit hip hop,1999,1990s,72,True,Vibe energética bailable,2.0423061821106914,1.493698291462625
+true - single edit,spandau ballet,dance rock,2008,2000s,72,False,Vibe energética bailable,-0.1983914710256017,0.07274649161649607
+lovely day,bill withers,classic soul,1977,1970s,72,False,Vibe energética bailable,0.6126570905093839,1.4380919417788005
+behind blue eyes,limp bizkit,alternative metal,2003,2000s,72,False,Vibe acústica suave,-0.6769576405242,-1.093271334723944
+all i want,kodaline,irish pop,2013,2010s,72,False,Vibe acústica suave,-1.1183594772891499,-2.4269095206678917
+maggie may,rod stewart,adult standards,1971,1970s,72,True,Vibe acústica suave,-0.8636658181387101,1.2706674151316812
+time after time,cyndi lauper,dance pop,2014,2010s,72,False,Vibe acústica suave,-0.600208089216393,-0.17825861563247836
+stuck in the middle with you,stealers wheel,classic rock,2009,2000s,72,False,Vibe energética bailable,1.30165512137975,1.7157811961113538
+are you gonna go my way,lenny kravitz,permanent wave,1993,1990s,72,True,Vibe energética bailable,1.0448831465023443,0.9936212945595586
+feel,robbie williams,dance pop,2002,2000s,72,False,Vibe energética bailable,1.0112227502435815,-0.8108345141944648
+angie,the rolling stones,album rock,1973,1970s,72,True,Vibe acústica suave,-0.837730807808692,-0.16074460075347705
+mary jane's last dance,tom petty and the heartbreakers,album rock,2008,2000s,72,False,Vibe energética bailable,0.7042443388770193,-0.6928052090520812
+god only knows - remastered,the beach boys,baroque pop,1966,1960s,72,False,Vibe acústica suave,-0.4191603933551752,0.6063378245550994
+welcome to the jungle,guns n' roses,glam metal,1987,1980s,72,False,Vibe energética bailable,1.7189243992139795,-1.2276274892733747
+the way you make me feel - 2012 remaster,michael jackson,pop,1987,1980s,72,True,Vibe energética bailable,2.106347371449096,1.0293978348752884
+wouldn't it be nice - stereo mix,the beach boys,baroque pop,1966,1960s,72,False,Vibe acústica suave,-0.5767991518877356,0.7187654343217565
+deutschland,rammstein,alternative metal,2019,2010s,72,False,Vibe energética bailable,1.746032277633005,-1.937831115301225

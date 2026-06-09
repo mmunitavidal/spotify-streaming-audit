@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+duckdb
+scikit-learn
+joblib
+requests
+jupyter
+nbconvert
