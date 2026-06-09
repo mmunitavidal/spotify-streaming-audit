@@ -5,7 +5,6 @@ Dashboard interactivo desarrollado como parte del proyecto Spotify Streaming Aud
 Dashboard público:  
 https://public.tableau.com/app/profile/isbeth.hernandez/viz/SpotifyStreamingListo/DashboardFinal?publish=yes
 
-El dashboard fue desarrollado por Isbeth Hernández como parte del trabajo grupal.
 
 Visualizaciones principales:
 

@@ -112,15 +112,14 @@ El proyecto cuenta con un dashboard desarrollado en Tableau Public.
 Dashboard público:  
 https://public.tableau.com/app/profile/isbeth.hernandez/viz/SpotifyStreamingListo/DashboardFinal?publish=yes
 
-El dashboard fue desarrollado por Isbeth Hernández como parte del trabajo grupal.
 
 ## Limitaciones
 
-- Popularity es una foto del momento y puede cambiar con el tiempo.
-- No se contó con métricas reales de usuario como skips, likes, tiempo de escucha o retención.
-- Grammy se integró principalmente a nivel artista.
-- Correlación no implica causalidad.
-- La propuesta debe validarse con datos reales de uso y A/B testing.
+- `Popularity` representa una foto del momento y puede cambiar con el tiempo.
+- No se contó con métricas reales de comportamiento de usuarios, como skips, likes, tiempo de escucha o retención.
+- El cruce con Grammy se realizó principalmente a nivel artista, por lo que debe interpretarse como una señal complementaria de prestigio y no como causalidad directa canción por canción.
+- La relación entre atributos acústicos, clusters y Popularity no implica causalidad.
+- El sistema ayuda a priorizar canciones para playlists premium, pero debe validarse con datos reales de uso y pruebas A/B antes de una implementación definitiva.
 
 ## Estructura del repositorio
 
